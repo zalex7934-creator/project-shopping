@@ -1,0 +1,98 @@
+const items =[
+{
+name :"NY Knicks Jersey",
+category : "eastern conference",
+price: 75,
+},
+
+{
+name: " LA Lakers Jersey",
+category : "Western conference",
+price: 90,
+
+},
+
+{
+name :"Toronto Raptors Jersey",
+category: "Eastern conference",
+price:70,
+},
+
+{
+name: "Houston Rockets Jersey",
+category:"Western Conference",
+price:65,
+
+},
+{
+name:"Atlanta Hawks Jersey",
+category:"Eastern conference",
+price:60,
+},
+{
+name: "Denver Nuggets Jersey",
+category: "Western conference",
+price:70,
+
+},
+
+{
+name: "Detroit Pistons",
+category: "Eastern Conference",
+price:67,
+
+
+
+},
+{
+name:" Pheonix Suns Jersey",
+category:"Western Conference",
+price:65,
+
+
+},
+{
+name:"Miami Heat Jersey",
+category:"Eastern conference",
+price:72,
+
+
+},
+
+{
+name:"Oklahoma Thunder Jersey",
+category:"Western Conference",
+price:80,
+
+
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+]
