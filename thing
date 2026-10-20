@@ -20,7 +20,7 @@ price:70,
 
 {
 name: "Houston Rockets Jersey",
-category:"Western Conference",
+category:"Western conference",
 price:65,
 
 },
@@ -37,8 +37,8 @@ price:70,
 },
 
 {
-name: "Detroit Pistons",
-category: "Eastern Conference",
+name: "Detroit Pistons Jersey",
+category: "Eastern conference",
 price:67,
 
 
@@ -46,7 +46,7 @@ price:67,
 },
 {
 name:" Pheonix Suns Jersey",
-category:"Western Conference",
+category:"Western conference",
 price:65,
 
 
@@ -61,38 +61,111 @@ price:72,
 
 {
 name:"Oklahoma Thunder Jersey",
-category:"Western Conference",
+category:"Western conference",
 price:80,
 
 
 },
 
+{
+name:"Orlando Magic Jersey",
+category:"Eastern conference",
+price:65,
 
 
+},
+{
+name:"Utah Jazz Jersey",
+category:"Western conference",
+price:50,
 
 
+},
+{
+name:"Broolyn Nets Jersey",
+category:"Eastern conference",
+price:53,
 
 
+},
+{
+name:"Golden State Warriors Jersey",
+category:"Western conference",
+price:80,
+},
+{
+name:"Cleveland Cavaliers",
+category:"Eastern conference",
+price:69,
 
 
+},
+{
+name:"Memphis Grizzlies Jersey",
+category:"Western conference",
+price:70,
 
 
+},
+{
+name:"Boston Celtics Jersey",
+category:"Eastern conference",
+price:75,
 
 
+},
+{
+name:"San Antonio Spurs Jersey",
+category:"Western conference",
+price:80,
 
 
+},
+{
+name:"Charlotte Hornets Jersey",
+category:"Eastern conference",
+price:65,
 
 
+},
 
 
+{
+name:"New Orlean Pelicans Jersey",
+category:"Western conference",
+price:70,
 
 
-
-
-
-
-
-
+},
 
 
 ]
+const cart= []
+
+function Addtocart(items){
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
