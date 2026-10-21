@@ -142,9 +142,9 @@ price:70,
 ]
 const cart= []
 
-function Addtocart(items){
+function Addtocart(cartcount){
+cart.push(items)
 
-    
 
 
 
