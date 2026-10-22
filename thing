@@ -143,8 +143,8 @@ price:70,
 const cart= []
 
 function Addtocart(cartcount){
-cart.push(items)
-
+cart.push(cartcount)
+console
 
 
 
