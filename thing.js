@@ -153,21 +153,15 @@ qty:1,
 ]
 const cart= []
 
-function Addtocart(cartcount){
-for (let i=0;i< cartcount.length;i++){
-    cart+=1
+function Addtocart(chosenitem){
+
+for(i=0;items.length;i++)
+{
+let chosenitem= items[i]
+cart.push(chosenitem)
+console.log(cart)
+
 }
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -178,7 +172,7 @@ for (let i=0;i< cartcount.length;i++){
 
 
 }
-
-
+Addtocart("Miami Heat Jersey")
+console.log(cart)
 
 
