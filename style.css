@@ -8,25 +8,24 @@ body,
 }
 
 
-.products-container {
+.container {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
-  padding: 20px;
+  flex-direction: row;
+ justify-content: space-around;
 }
 .card {
-  border: 1px solid #ccc;
   padding: 15px;
   width: 200px;
-  border-radius: 8px;
-  background-color: #ffffff;
+  height:450px;
+  background-color: #0cc7887c;
   text-align: center;
 }
-.card-title {
+.cardtitle {
   font-size: 18px;
-  font-weight: bold;
+  font-weight: normal;
 }
-.card-price {
+.cardprice {
   font-size: 16px;
   color: #333;
   margin: 10px 0;

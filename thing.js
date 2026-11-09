@@ -133,15 +133,7 @@ function Addtocart(itemnumber) {
   let chosenitem = items[itemnumber];
   cart.push(chosenitem);
 }
-function removefromcart(itemremoved) {
-  let tempCart = [];
-  for (let i = 0; i < cart.length; i++) {
-    if (i !== itemremoved) {
-      tempCart.push(cart[i]);
-    }
-  }
-  cart = tempCart;
-}
+
 
 function calculateTotal() {
   let total = 0;
