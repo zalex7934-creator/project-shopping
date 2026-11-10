@@ -132,6 +132,7 @@ const cart = [];
 function Addtocart(itemnumber) {
   let chosenitem = items[itemnumber];
   cart.push(chosenitem);
+ 
 }
 
 
@@ -140,6 +141,11 @@ function calculateTotal() {
   for (let i = 0; i < cart.length; i++) {
     total += cart[i].price;
   }
-  console.log("Total Price: $" + total);
-  return total;
+  console.log("total price: $" + total);
+  return total
 }
+
+ cart.forEach((dennis)=> console.log(dennis.name))
+ Addtocart(0)
+ Addtocart(1)
+ calculateTotal()
