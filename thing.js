@@ -146,6 +146,24 @@ function calculateTotal() {
 }
 
  cart.forEach((dennis)=> console.log(dennis.name))
- Addtocart(0)
- Addtocart(1)
- calculateTotal()
+ 
+
+
+
+ function inject(item) {
+  const container = document.querySelector(".container");
+  container.insertAdjacentHTML(
+    "beforeend",
+    `<div class="card">
+        <h2 class="cardtitle">${item.name}</h2>
+        <img src="${item.img}" alt="" />
+        <p>filler filler filler</p>
+      </div> `,
+  );
+}
+const buttons = document.querySelectorAll("button");
+buttons.forEach((button) =>
+  button.addEventListener("click", function (event) {
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+  }),
+);

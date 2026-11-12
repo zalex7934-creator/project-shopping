@@ -3,21 +3,23 @@ body,
 * {
   font-size: 10px;
   box-sizing: border-box;
-  margin: 0;
+  margin: 10;
   padding: 0;
+  
 }
 
 
 .container {
-  display: flex;
+ display: grid;
+  grid-template-columns: auto auto auto;
   flex-wrap: wrap;
-  flex-direction: row;
+flex-direction: row;
  justify-content: space-around;
 }
 .card {
   padding: 15px;
   width: 200px;
-  height:450px;
+  height: 350px;
   background-color: #0cc7887c;
   text-align: center;
 }
