@@ -154,12 +154,20 @@ function inject(item, index) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
    "beforeend",
-   `<div class="card" data-item="${index}">
+   `<div class="card"></div>
   <h2 class="cardtitle">${item.name}</h2>
-   <img class="card-img" src="${item.img}" alt="" />
-   <p class="cardprice">$${item.price}</p>
+   <img src="${item.img}" alt="" />
+   <p class="cardprice">${item.price}</p>
    <button class="cardbtn">Add To Cart</button>
   </div>`
   );
 }
 
+const buttons = document.querySelectorAll(".cardbtn");
+buttons.forEach((button) =>
+  button.addEventListener("click", function (event) {
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+    
+    
+  }),
+);
