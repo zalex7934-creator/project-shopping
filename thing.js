@@ -150,7 +150,7 @@ function calculateTotal() {
 
 
 
-function inject(item, index) {
+function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
    "beforeend",

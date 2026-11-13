@@ -15,6 +15,7 @@ body,
   flex-wrap: wrap;
 flex-direction: row;
  justify-content: space-around;
+
 }
 .card {
   padding: 15px;
@@ -23,6 +24,7 @@ flex-direction: row;
   background-color: #0cc7887c;
   text-align: center;
 }
+
 .cardtitle {
   font-size: 18px;
   font-weight: normal;
