@@ -150,20 +150,27 @@ function calculateTotal() {
 
 
 
- function inject(item) {
+function inject(item, index) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
-    "beforeend",
-    `<div class="card">
-        <h2 class="cardtitle">${item.name}</h2>
-        <img src="${item.img}" alt="" />
-        <p>filler filler filler</p>
-      </div> `,
+   "beforeend",
+   `<div class="card" data-item="${index}">
+  <h2 class="cardtitle">${item.name}</h2>
+   <img class="card-img" src="${item.img}" alt="" />
+   <p class="cardprice">$${item.price}</p>
+   <button class="cardbtn">Add To Cart</button>
+  </div>`
   );
 }
-const buttons = document.querySelectorAll("button");
-buttons.forEach((button) =>
+
+items.forEach((item, index) => {
+inject(item, index);
+});
+
+const buttons = document.querySelectorAll(".cardbtn");
+buttons.forEach((button) => {
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("data-item"));
-  }),
-);
+  let itemIndex = event.target.closest(".card").getAttribute("data-item");
+   Addtocart(itemIndex);
+  });
+});
