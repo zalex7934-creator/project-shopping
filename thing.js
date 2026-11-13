@@ -163,14 +163,3 @@ function inject(item, index) {
   );
 }
 
-items.forEach((item, index) => {
-inject(item, index);
-});
-
-const buttons = document.querySelectorAll(".cardbtn");
-buttons.forEach((button) => {
-  button.addEventListener("click", function (event) {
-  let itemIndex = event.target.closest(".card").getAttribute("data-item");
-   Addtocart(itemIndex);
-  });
-});
