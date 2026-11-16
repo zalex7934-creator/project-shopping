@@ -2,128 +2,128 @@ const items = [
   {
     name: "NY Knicks Jersey",
     category: "eastern conference",
-    price: 75,
+    price: "$"+75,
     qty: 1,
   },
 
   {
     name: " LA Lakers Jersey",
     category: "Western conference",
-    price: 90,
+    price: "$"+90,
     qty: 1,
   },
 
   {
     name: "Toronto Raptors Jersey",
     category: "Eastern conference",
-    price: 70,
+    price: "$"+70,
     qty: 1,
   },
 
   {
     name: "Houston Rockets Jersey",
     category: "Western conference",
-    price: 65,
+    price: "$"+65,
     qty: 1,
   },
   {
     name: "Atlanta Hawks Jersey",
     category: "Eastern conference",
-    price: 60,
+    price: "$"+60,
     qty: 1,
   },
   {
     name: "Denver Nuggets Jersey",
     category: "Western conference",
-    price: 70,
+    price: "$"+70,
     qty: 1,
   },
 
   {
     name: "Detroit Pistons Jersey",
     category: "Eastern conference",
-    price: 67,
+    price: "$"+67,
     qty: 1,
   },
   {
     name: " Pheonix Suns Jersey",
     category: "Western conference",
-    price: 65,
+    price: "$"+65,
     qty: 1,
   },
   {
     name: "Miami Heat Jersey",
     category: "Eastern conference",
-    price: 72,
+    price: "$"+72,
     qty: 1,
   },
 
   {
     name: "Oklahoma Thunder Jersey",
     category: "Western conference",
-    price: 80,
+    price: "$"+80,
     qty: 1,
   },
 
   {
     name: "Orlando Magic Jersey",
     category: "Eastern conference",
-    price: 65,
+    price: "$"+65,
     qty: 1,
   },
   {
     name: "Utah Jazz Jersey",
     category: "Western conference",
-    price: 50,
+    price: "$"+50,
     qty: 1,
   },
   {
     name: "Broolyn Nets Jersey",
     category: "Eastern conference",
-    price: 53,
+    price: "$"+53,
     qty: 1,
   },
   {
     name: "Golden State Warriors Jersey",
     category: "Western conference",
-    price: 80,
+    price: "$"+80,
     qty: 1,
   },
   {
     name: "Cleveland Cavaliers",
     category: "Eastern conference",
-    price: 69,
+    price: "$"+69,
     qty: 1,
   },
   {
     name: "Memphis Grizzlies Jersey",
     category: "Western conference",
-    price: 70,
+    price: "$"+70,
     qty: 1,
   },
   {
     name: "Boston Celtics Jersey",
     category: "Eastern conference",
-    price: 75,
+    price: "$"+75,
     qty: 1,
   },
   {
     name: "San Antonio Spurs Jersey",
     category: "Western conference",
-    price: 80,
+    price: "$"+80,
     qty: 1,
   },
   {
     name: "Charlotte Hornets Jersey",
     category: "Eastern conference",
-    price: 65,
+    price: "$"+65,
     qty: 1,
   },
 
   {
     name: "New Orlean Pelicans Jersey",
     category: "Western conference",
-    price: 70,
+    price: "$"+70,
     qty: 1,
   },
 ];
@@ -154,7 +154,7 @@ function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
    "beforeend",
-   `<div class="card"></div>
+   `<div class="card">
   <h2 class="cardtitle">${item.name}</h2>
    <img src="${item.img}" alt="" />
    <p class="cardprice">${item.price}</p>
@@ -163,11 +163,16 @@ function inject(item) {
   );
 }
 
-const buttons = document.querySelectorAll(".cardbtn");
+  items.forEach((item) => {inject(item)});
+
+
+  const buttons = document.querySelectorAll(".cardbtn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("data-item"));
+    console.log(event.target.closest(".card").getAttribute("item.name"));
     
     
   }),
 );
+
+
