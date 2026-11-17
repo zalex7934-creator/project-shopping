@@ -4,6 +4,8 @@ const items = [
     category: "eastern conference",
     price: "$"+75,
     qty: 1,
+
+  
   },
 
   {
