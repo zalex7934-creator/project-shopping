@@ -171,10 +171,28 @@ function inject(item) {
   const buttons = document.querySelectorAll(".cardbtn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("item.name"));
+    console.log(event.target.closest(".card").getAttribute("items.name"));
     
     
   }),
 );
 
+function showCart() {
+  document.querySelector(".pop").style.display = "flex";
+}
+showCart();
 
+
+
+
+
+
+
+
+
+function filter(){
+
+
+
+
+}
