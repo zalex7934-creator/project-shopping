@@ -171,7 +171,7 @@ function inject(item) {
   const buttons = document.querySelectorAll(".cardbtn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("items.name"));
+    console.log(event.target.closest("").getAttribute("items[index].name"));
     
     
   }),
