@@ -92,7 +92,7 @@ const items = [
     qty: 1,
   },
   {
-    name: "Cleveland Cavaliers",
+    name: "Cleveland Cavaliers Jersey",
     category: "Eastern conference",
     price: "$"+69,
     qty: 1,
@@ -165,13 +165,13 @@ function inject(item) {
   );
 }
 
-  items.forEach((item) => {inject(item)});
+  // items.forEach((item) => {inject(item)});
 
 
   const buttons = document.querySelectorAll(".cardbtn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest("").getAttribute("items[index].name"));
+    console.log(event.target.closest(".card").getAttribute("data-item"));
     
     
   }),
