@@ -165,13 +165,13 @@ function inject(item) {
   );
 }
 
-  // items.forEach((item) => {inject(item)});
+items.forEach((item) => {inject(item)});
 
 
   const buttons = document.querySelectorAll(".cardbtn");
 buttons.forEach((button) =>
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest(".card").getAttribute("data-item"));
+    console.log(event.target.closest(".card").getAttribute(""));
     
     
   }),
@@ -190,8 +190,8 @@ showCart();
 
 
 
-function filter(){
-
+function filteritems(){
+const filterstuff= items.filter(item => item.category==="Western conference")
 
 
 
