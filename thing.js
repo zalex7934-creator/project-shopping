@@ -2,7 +2,7 @@ const items = [
   {
     name: "NY Knicks Jersey",
     category: "eastern conference",
-    price: "$"+75,
+    price: 75,
     qty: 1,
 
   
@@ -11,130 +11,131 @@ const items = [
   {
     name: " LA Lakers Jersey",
     category: "Western conference",
-    price: "$"+90,
+    price: 90,
     qty: 1,
   },
 
   {
     name: "Toronto Raptors Jersey",
     category: "Eastern conference",
-    price: "$"+70,
+    price: 70,
     qty: 1,
   },
 
   {
     name: "Houston Rockets Jersey",
     category: "Western conference",
-    price: "$"+65,
+    price: 65,
     qty: 1,
   },
   {
     name: "Atlanta Hawks Jersey",
     category: "Eastern conference",
-    price: "$"+60,
+    price: 60,
     qty: 1,
   },
   {
     name: "Denver Nuggets Jersey",
     category: "Western conference",
-    price: "$"+70,
+    price: 70,
     qty: 1,
   },
 
   {
     name: "Detroit Pistons Jersey",
     category: "Eastern conference",
-    price: "$"+67,
+    price: 67,
     qty: 1,
   },
   {
     name: " Pheonix Suns Jersey",
     category: "Western conference",
-    price: "$"+65,
+    price: 65,
     qty: 1,
   },
   {
     name: "Miami Heat Jersey",
     category: "Eastern conference",
-    price: "$"+72,
+    price: 72,
     qty: 1,
   },
 
   {
     name: "Oklahoma Thunder Jersey",
     category: "Western conference",
-    price: "$"+80,
+    price: 80,
     qty: 1,
   },
 
   {
     name: "Orlando Magic Jersey",
     category: "Eastern conference",
-    price: "$"+65,
+    price: 65,
     qty: 1,
   },
   {
     name: "Utah Jazz Jersey",
     category: "Western conference",
-    price: "$"+50,
+    price: 50,
     qty: 1,
   },
   {
     name: "Broolyn Nets Jersey",
     category: "Eastern conference",
-    price: "$"+53,
+    price: 53,
     qty: 1,
   },
   {
     name: "Golden State Warriors Jersey",
     category: "Western conference",
-    price: "$"+80,
+    price:80,
     qty: 1,
   },
   {
     name: "Cleveland Cavaliers Jersey",
     category: "Eastern conference",
-    price: "$"+69,
+    price: 69,
     qty: 1,
   },
   {
     name: "Memphis Grizzlies Jersey",
     category: "Western conference",
-    price: "$"+70,
+    price: 70,
     qty: 1,
   },
   {
     name: "Boston Celtics Jersey",
     category: "Eastern conference",
-    price: "$"+75,
+    price: 75,
     qty: 1,
   },
   {
     name: "San Antonio Spurs Jersey",
     category: "Western conference",
-    price: "$"+80,
+    price: 80,
     qty: 1,
   },
   {
     name: "Charlotte Hornets Jersey",
     category: "Eastern conference",
-    price: "$"+65,
+    price: 65,
     qty: 1,
   },
 
   {
     name: "New Orlean Pelicans Jersey",
     category: "Western conference",
-    price: "$"+70,
+    price: 70,
     qty: 1,
   },
 ];
 const cart = [];
 
-function Addtocart(itemnumber) {
+function addtoCart(itemnumber) {
   let chosenitem = items[itemnumber];
   cart.push(chosenitem);
- 
+ console.log("Added to cart:", chosenitem.name);
+  calculateTotal();
 }
 
 
@@ -147,7 +148,7 @@ function calculateTotal() {
   return total
 }
 
- cart.forEach((dennis)=> console.log(dennis.name))
+ 
  
 
 
@@ -159,7 +160,7 @@ function inject(item) {
    `<div class="card">
   <h2 class="cardtitle">${item.name}</h2>
    <img src="${item.img}" alt="" />
-   <p class="cardprice">${item.price}</p>
+   <p class="cardprice">$${item.price}</p>
    <button class="cardbtn">Add To Cart</button>
   </div>`
   );
@@ -169,9 +170,9 @@ items.forEach((item) => {inject(item)});
 
 
   const buttons = document.querySelectorAll(".cardbtn");
-buttons.forEach((button) =>
+buttons.forEach((button,index) =>
   button.addEventListener("click", function (event) {
-   
+   addtoCart(index);
     
     
   }),
@@ -183,11 +184,24 @@ buttons.forEach((button) =>
 
 
 
+const eastBtn = document.querySelector(".eastbtn");
+const westBtn = document.querySelector(".westbtn");
 
-
-function filteritems(){
-const filterstuff= items.filter(item => item.category==="Western conference")
-
-
-
-}
+eastBtn.addEventListener("click", function() {
+  const container = document.querySelector(".container");
+  container.textContent = "";
+  for (let i = 0; i < items.length; i++) {
+    if (items[i].category === "Eastern conference") {
+      inject(items[i]);
+    }
+  }
+});
+westBtn.addEventListener("click", function() {
+  const container = document.querySelector(".container");
+  container.textContent = "";
+  for (let i = 0; i < items.length; i++) {
+    if (items[i].category === "Western conference") {
+      inject(items[i]);
+    }
+  }
+});
