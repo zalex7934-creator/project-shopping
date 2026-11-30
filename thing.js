@@ -184,31 +184,5 @@ buttons.forEach((button,index) =>
 
 
 
-const eastBtn = document.querySelector(".eastbtn");
-const westBtn = document.querySelector(".westbtn");
 
-eastBtn.addEventListener("click", function() {
-  const container = document.querySelector(".container");
-  const cards = document.querySelectorAll(".card");
-  for (let i = 0; i < items.length; i++) {
-    if (items[i].category === "Eastern conference") {
-      cards[i].classList.remove("hide");
-    }
-    else {
-      cards[i].classList.add("hide");
-  }
-}
-});
 
-westBtn.addEventListener("click", function() {
-  const container = document.querySelector(".container");
-  const cards = document.querySelectorAll(".card");
-  for (let i = 0; i < items.length; i++) {
-    if (items[i].category === "Western conference") {
-      cards[i].classList.remove("hide");
-    }
-    else {
-      cards[i].classList.add("hide");
-  }
-}
-});
