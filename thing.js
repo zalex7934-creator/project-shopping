@@ -177,7 +177,17 @@ buttons.forEach((button,index) =>
     
   }),
 );
-
+function filterByCat(category) {
+  document.querySelectorAll(".card").forEach((card) => {
+    let cardCat = 
+    if (category === cardCat || category === "all") {
+      card.style.display = "";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+filterByCat("all");
 
 
 
