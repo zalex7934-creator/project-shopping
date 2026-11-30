@@ -1,7 +1,7 @@
 const items = [
   {
     name: "NY Knicks Jersey",
-    category: "eastern conference",
+    category: "Eastern conference",
     price: 75,
     qty: 1,
 
@@ -189,19 +189,26 @@ const westBtn = document.querySelector(".westbtn");
 
 eastBtn.addEventListener("click", function() {
   const container = document.querySelector(".container");
-  container.textContent = "";
+  const cards = document.querySelectorAll(".card");
   for (let i = 0; i < items.length; i++) {
     if (items[i].category === "Eastern conference") {
-      inject(items[i]);
+      cards[i].classList.remove("hide");
     }
+    else {
+      cards[i].classList.add("hide");
   }
+}
 });
+
 westBtn.addEventListener("click", function() {
   const container = document.querySelector(".container");
-  container.textContent = "";
+  const cards = document.querySelectorAll(".card");
   for (let i = 0; i < items.length; i++) {
     if (items[i].category === "Western conference") {
-      inject(items[i]);
+      cards[i].classList.remove("hide");
     }
+    else {
+      cards[i].classList.add("hide");
   }
+}
 });
