@@ -157,7 +157,7 @@ function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
    "beforeend",
-   `<div class="card">
+   `<div class="card"data-category="${item.category}">
   <h2 class="cardtitle">${item.name}</h2>
    <img src="${item.img}" alt="" />
    <p class="cardprice">$${item.price}</p>
@@ -179,7 +179,7 @@ buttons.forEach((button,index) =>
 );
 function filterByCat(category) {
   document.querySelectorAll(".card").forEach((card) => {
-    let cardCat = 
+    let cardCat = card.getAttribute("data-category");
     if (category === cardCat || category === "all") {
       card.style.display = "";
     } else {
@@ -190,9 +190,19 @@ function filterByCat(category) {
 filterByCat("all");
 
 
+const allBtn = document.querySelector(".allbtn");
+const eastBtn = document.querySelector(".eastbtn");
+const westBtn = document.querySelector(".westbtn");
 
+allBtn.addEventListener("click", function () {
+  filterByCat("all");});
 
+eastBtn.addEventListener("click", function () {
+  filterByCat("Eastern conference");
+});
 
-
-
-
+westBtn.addEventListener("click", function () {
+filterByCat("Western conference");
+}
+);
+function cartdisplay()
