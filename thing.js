@@ -205,4 +205,11 @@ westBtn.addEventListener("click", function () {
 filterByCat("Western conference");
 }
 );
-function cartdisplay()
+ function showCart() {
+  document.querySelector(".pop").style.display = "flex";
+  
+    
+    
+  
+ }
+showCart();
