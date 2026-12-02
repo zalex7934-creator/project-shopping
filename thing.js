@@ -148,68 +148,74 @@ function calculateTotal() {
   return total
 }
 
- 
- 
-
-
-
-function inject(item) {
-  const container = document.querySelector(".container");
-  container.insertAdjacentHTML(
-   "beforeend",
-   `<div class="card"data-category="${item.category}">
-  <h2 class="cardtitle">${item.name}</h2>
-   <img src="${item.img}" alt="" />
-   <p class="cardprice">$${item.price}</p>
-   <button class="cardbtn">Add To Cart</button>
-  </div>`
-  );
+ function removecart(items){
+for (let i = 0; i < cart.length; i++){
+if(items===cart[i].name);
+if(cart[i].qty=== 0){
+  cart.splice(i,1)
 }
 
-items.forEach((item) => {inject(item)});
-
-
-  const buttons = document.querySelectorAll(".cardbtn");
-buttons.forEach((button,index) =>
-  button.addEventListener("click", function (event) {
-   addtoCart(index);
-    
-    
-  }),
-);
-function filterByCat(category) {
-  document.querySelectorAll(".card").forEach((card) => {
-    let cardCat = card.getAttribute("data-category");
-    if (category === cardCat || category === "all") {
-      card.style.display = "";
-    } else {
-      card.style.display = "none";
-    }
-  });
 }
-filterByCat("all");
 
-
-const allBtn = document.querySelector(".allbtn");
-const eastBtn = document.querySelector(".eastbtn");
-const westBtn = document.querySelector(".westbtn");
-
-allBtn.addEventListener("click", function () {
-  filterByCat("all");});
-
-eastBtn.addEventListener("click", function () {
-  filterByCat("Eastern conference");
-});
-
-westBtn.addEventListener("click", function () {
-filterByCat("Western conference");
-}
-);
- function showCart() {
-  document.querySelector(".pop").style.display = "flex";
-  
-    
-    
-  
  }
-showCart();
+ addtoCart(5)
+ removecart("Denver Nuggets Jersey")
+
+
+// function inject(item) {
+//   const container = document.querySelector(".container");
+//   container.insertAdjacentHTML(
+//    "beforeend",
+//    `<div class="card"data-category="${item.category}">
+//   <h2 class="cardtitle">${item.name}</h2>
+//    <img src="${item.img}" alt="" />
+//    <p class="cardprice">$${item.price}</p>
+//    <button class="cardbtn">Add To Cart</button>
+//   </div>`
+//   );
+// }
+
+// items.forEach((item) => {inject(item)});
+
+
+//   const buttons = document.querySelectorAll(".cardbtn");
+// buttons.forEach((button,index) =>
+//   button.addEventListener("click", function (event) {
+//    addtoCart(index);
+    
+    
+//   }),
+// );
+// function filterByCat(category) {
+//   document.querySelectorAll(".card").forEach((card) => {
+//     let cardCat = card.getAttribute("data-category");
+//     if (category === cardCat || category === "all") {
+//       card.style.display = "";
+//     } else {
+//       card.style.display = "none";
+//     }
+//   });
+// }
+// filterByCat("all");
+
+
+// const allBtn = document.querySelector(".allbtn");
+// const eastBtn = document.querySelector(".eastbtn");
+// const westBtn = document.querySelector(".westbtn");
+
+// allBtn.addEventListener("click", function () {
+//   filterByCat("all");});
+
+// eastBtn.addEventListener("click", function () {
+//   filterByCat("Eastern conference");
+// });
+
+// westBtn.addEventListener("click", function () {
+// filterByCat("Western conference");
+// }
+// );
+//  function showCart() {
+//   document.querySelector(".pop").style.display = "flex";
+// document.querySelectorAll(".card")
+//  }
+// showCart();
