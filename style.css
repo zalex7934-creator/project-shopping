@@ -67,12 +67,44 @@ border-radius: 5px;
 }
 
 .pop {
+  flex-direction: row;
   display: none;
-  width: 500px;
-  height: 500px;
+  width: 1300px;
+  height: 375px;
   position: absolute;
   top: 50%;
   left: 50%;
   background-color: red;
-  transform: translate(-25%, 200%);
+  transform: translate(-29%, -135%);
+}
+.removebtn{
+  padding: 8px 16px;
+font-size: 15px;
+background-color: aqua;
+border: none;
+border-radius: 5px;
+}
+.cartitems{
+display: flex;
+
+flex-wrap: wrap;
+padding: 4px;
+margin:4px
+
+}
+.listofstuff p {
+ font-size: 20px;
+ margin: 0;
+ gap: 10px;
+ background-color: rgb(12, 151, 206);
+}
+.pop h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.totaldisplay {
+  font-weight: bold;
+  font-size: 18px;
+
+  
 }

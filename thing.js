@@ -135,7 +135,9 @@ function addtoCart(itemnumber) {
   let chosenitem = items[itemnumber];
   cart.push(chosenitem);
  console.log("Added to cart:", chosenitem.name);
-  calculateTotal();
+
+  renderCart();
+  showCart();
 }
 
 
@@ -144,21 +146,19 @@ function calculateTotal() {
   for (let i = 0; i < cart.length; i++) {
     total += cart[i].price;
   }
+  const totalDisplay = document.querySelector(".totaldisplay");
+  if (totalDisplay) {
+    totalDisplay.textContent = "Total: $" + total;
+  }
   console.log("total price: $" + total);
   return total
-}
-
- function removecart(items){
-for (let i = 0; i < cart.length; i++){
-if(items===cart[i].name);
-if(cart[i].qty=== 0){
-  cart.splice(i,1)
-}
 
 }
 
- }
-
+function removeFromCart(cartIndex) {
+  cart.splice(cartIndex, 1);
+  renderCart();
+}
 
 
 function inject(item) {
@@ -213,16 +213,35 @@ westBtn.addEventListener("click", function () {
 filterByCat("Western conference");
 }
 );
- function showCart() {
+
+function renderCart() {
+  const cartItemsDiv = document.querySelector(".cartitems");
+  cartItemsDiv.innerHTML = "";
+
+  for (let i = 0; i < cart.length; i++) {
+    cartItemsDiv.insertAdjacentHTML(
+      "beforeend",
+      `<div class="listofstuff">
+        <p>${cart[i].name} - $${cart[i].price}</p>
+    <button class="removebtn">Remove</button>
+      </div>`
+    );
+  }
+  const removeButtons = document.querySelectorAll(".removebtn");
+  removeButtons.forEach((button, index) => {
+    button.addEventListener("click", function () {
+      removeFromCart(index);
+    });
+  });
+
+  calculateTotal();
+}
+
+
+function showCart() {
   document.querySelector(".pop").style.display = "flex";
+}
 
- }
-showCart();
-function displaycart(){
-for (let i = 0; i < cart.length; i++){
-  buttons.forEach((button) =>
-    button.addEventListener("click", function (event) {
-inject(cart))
-)}
 
-displaycart()
+
+document.querySelector(".cartbtn").addEventListener("click", showCart);
