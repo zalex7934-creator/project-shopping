@@ -163,6 +163,7 @@ function removeFromCart(cartIndex) {
 
 function inject(item) {
   const container = document.querySelector(".container");
+  items.forEach((item) => {
   container.insertAdjacentHTML(
    "beforeend",
    `<div class="card"data-category="${item.category}"  >
@@ -172,6 +173,7 @@ function inject(item) {
    <button class="cardbtn">Add To Cart</button>
   </div>`
   );
+});
 }
 
 items.forEach((item) => {inject(item)});
