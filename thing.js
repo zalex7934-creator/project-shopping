@@ -266,4 +266,4 @@ document.querySelector(".pop").style.display = "flex";
 
 
 
-document.querySelector(".cartbtn").addEventListener("click", showCart);
+
