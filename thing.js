@@ -243,7 +243,7 @@ cartpItems.innerHTML = "";
     cartpItems.insertAdjacentHTML(
     "beforeend",
     `<div class="listofstuff">
-     <p>${cart[i].name} - $${cart[i].price}</p>
+     <p>${cart[i].name}-$${cart[i].price}</p>
     <button class="removebtn">Remove</button>
      </div>`
     );
