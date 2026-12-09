@@ -237,10 +237,10 @@ filterByCat("Western conference");
 );
 
 function physicalcart() {
- const cartItemsDiv = document.querySelector(".cartitems");
-cartItemsDiv.innerHTML = "";
+ const cartpItems = document.querySelector(".cartitems");
+cartpItems.innerHTML = "";
   for (let i = 0; i < cart.length; i++) {
-    cartItemsDiv.insertAdjacentHTML(
+    cartpItems.insertAdjacentHTML(
     "beforeend",
     `<div class="listofstuff">
      <p>${cart[i].name} - $${cart[i].price}</p>
